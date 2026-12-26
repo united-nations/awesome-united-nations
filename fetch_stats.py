@@ -1,7 +1,10 @@
 #!/usr/bin/env -S uv run --script
 # /// script
-# requires-python = ">=3.11"
+# requires-python = ">=3.14"
 # dependencies = ["requests", "joblib", "python-dotenv"]
+#
+# [tool.uv]
+# exclude-newer = "7 days"
 # ///
 
 import os
